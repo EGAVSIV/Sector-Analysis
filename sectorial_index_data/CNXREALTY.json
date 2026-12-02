@@ -1,28 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T03:45:00.000",
-        "symbol":"NSE:CNXREALTY",
-        "open":447.75,
-        "high":449.8500061,
-        "low":444.70001221,
-        "close":448.3500061,
-        "volume":9618164.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
-        "datetime":"2022-11-18T03:45:00.000",
-        "symbol":"NSE:CNXREALTY",
-        "open":449.0,
-        "high":449.8500061,
-        "low":443.0,
-        "close":448.79998779,
-        "volume":25080372.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-21T03:45:00.000",
         "symbol":"NSE:CNXREALTY",
         "open":448.54998779,
@@ -10997,6 +10975,28 @@
         "low":963.35,
         "close":985.1,
         "volume":15433379.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:CNXREALTY",
+        "open":1003.55,
+        "high":1003.55,
+        "low":965.9,
+        "close":968.6,
+        "volume":10525234.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:CNXREALTY",
+        "open":966.05,
+        "high":978.9,
+        "low":955.95,
+        "close":962.15,
+        "volume":4850173.0,
         "timeframe":"D"
     },
     {
@@ -21993,10 +21993,10 @@
         "datetime":"2026-11-30T03:45:00.000",
         "symbol":"NSE:CNXREALTY",
         "open":963.35,
-        "high":985.1,
-        "low":963.35,
-        "close":985.1,
-        "volume":15433379.0,
+        "high":1003.55,
+        "low":955.95,
+        "close":962.15,
+        "volume":30808786.0,
         "timeframe":"W"
     },
     {
@@ -24637,6 +24637,17 @@
         "low":807.9,
         "close":985.1,
         "volume":214207389.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:CNXREALTY",
+        "open":1003.55,
+        "high":1003.55,
+        "low":955.95,
+        "close":962.15,
+        "volume":15375407.0,
         "timeframe":"M"
     }
 ]

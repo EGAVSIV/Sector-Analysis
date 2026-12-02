@@ -1,28 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-18T03:45:00.000",
-        "symbol":"NSE:BANKNIFTY",
-        "open":42545.75,
-        "high":42590.75,
-        "low":42223.699,
-        "close":42437.449,
-        "volume":280077146.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
-        "datetime":"2022-11-21T03:45:00.000",
-        "symbol":"NSE:BANKNIFTY",
-        "open":42286.949,
-        "high":42386.801,
-        "low":42202.551,
-        "close":42346.551,
-        "volume":259074794.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-22T03:45:00.000",
         "symbol":"NSE:BANKNIFTY",
         "open":42467.398,
@@ -10997,6 +10975,28 @@
         "low":63478.75,
         "close":64787.15,
         "volume":408846148.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:BANKNIFTY",
+        "open":64361.25,
+        "high":64663.0,
+        "low":64015.15,
+        "close":64168.05,
+        "volume":271887520.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:BANKNIFTY",
+        "open":63955.7,
+        "high":64019.85,
+        "low":63239.25,
+        "close":63529.35,
+        "volume":135575988.0,
         "timeframe":"D"
     },
     {
@@ -21994,9 +21994,9 @@
         "symbol":"NSE:BANKNIFTY",
         "open":63574.45,
         "high":64787.15,
-        "low":63478.75,
-        "close":64787.15,
-        "volume":408846148.0,
+        "low":63239.25,
+        "close":63530.45,
+        "volume":816319360.0,
         "timeframe":"W"
     },
     {
@@ -25550,6 +25550,17 @@
         "low":54582.0,
         "close":64787.15,
         "volume":7758442052.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:BANKNIFTY",
+        "open":64361.25,
+        "high":64663.0,
+        "low":63239.25,
+        "close":63526.55,
+        "volume":407582869.0,
         "timeframe":"M"
     }
 ]

@@ -5335,6 +5335,28 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_NEW_CONSUMP",
+        "open":12430.05,
+        "high":12477.55,
+        "low":12313.4,
+        "close":12346.65,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:NIFTY_NEW_CONSUMP",
+        "open":12310.1,
+        "high":12310.3,
+        "low":12189.3,
+        "close":12238.8,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2024-12-16T03:45:00.000",
         "symbol":"NSE:NIFTY_NEW_CONSUMP",
@@ -6461,9 +6483,9 @@
         "datetime":"2026-11-30T03:45:00.000",
         "symbol":"NSE:NIFTY_NEW_CONSUMP",
         "open":12328.65,
-        "high":12420.45,
-        "low":12304.55,
-        "close":12419.6,
+        "high":12477.55,
+        "low":12189.3,
+        "close":12238.6,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -6728,6 +6750,17 @@
         "high":12420.45,
         "low":11124.9,
         "close":12419.6,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_NEW_CONSUMP",
+        "open":12430.05,
+        "high":12477.55,
+        "low":12189.3,
+        "close":12238.95,
         "volume":0.0,
         "timeframe":"M"
     }

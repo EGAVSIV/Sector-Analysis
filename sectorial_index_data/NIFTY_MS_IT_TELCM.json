@@ -5335,6 +5335,28 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_MS_IT_TELCM",
+        "open":10183.95,
+        "high":10205.4,
+        "low":10104.3,
+        "close":10177.6,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:NIFTY_MS_IT_TELCM",
+        "open":10145.3,
+        "high":10149.3,
+        "low":10012.15,
+        "close":10020.95,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2024-12-16T03:45:00.000",
         "symbol":"NSE:NIFTY_MS_IT_TELCM",
@@ -6462,8 +6484,8 @@
         "symbol":"NSE:NIFTY_MS_IT_TELCM",
         "open":10142.55,
         "high":10220.95,
-        "low":10020.1,
-        "close":10219.2,
+        "low":10012.15,
+        "close":10020.95,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -6728,6 +6750,17 @@
         "high":10364.8,
         "low":9880.2,
         "close":10219.2,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_MS_IT_TELCM",
+        "open":10183.95,
+        "high":10205.4,
+        "low":10012.15,
+        "close":10021.25,
         "volume":0.0,
         "timeframe":"M"
     }

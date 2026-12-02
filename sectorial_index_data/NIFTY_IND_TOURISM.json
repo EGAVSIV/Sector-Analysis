@@ -1,28 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-18T03:45:00.000",
-        "symbol":"NSE:NIFTY_IND_TOURISM",
-        "open":5239.83,
-        "high":5239.83,
-        "low":5239.83,
-        "close":5239.83,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
-        "datetime":"2022-11-21T03:45:00.000",
-        "symbol":"NSE:NIFTY_IND_TOURISM",
-        "open":5263.56,
-        "high":5263.56,
-        "low":5263.56,
-        "close":5263.56,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-22T03:45:00.000",
         "symbol":"NSE:NIFTY_IND_TOURISM",
         "open":5321.67,
@@ -11000,6 +10978,28 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_IND_TOURISM",
+        "open":8557.1,
+        "high":8679.35,
+        "low":8543.4,
+        "close":8603.15,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:NIFTY_IND_TOURISM",
+        "open":8575.75,
+        "high":8580.0,
+        "low":8459.5,
+        "close":8472.35,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2010-01-04T03:45:00.000",
         "symbol":"NSE:NIFTY_IND_TOURISM",
@@ -20706,9 +20706,9 @@
         "datetime":"2026-11-30T03:45:00.000",
         "symbol":"NSE:NIFTY_IND_TOURISM",
         "open":8425.65,
-        "high":8551.55,
+        "high":8679.35,
         "low":8403.8,
-        "close":8550.75,
+        "close":8473.1,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -22942,6 +22942,17 @@
         "high":8577.3,
         "low":7647.2,
         "close":8550.75,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_IND_TOURISM",
+        "open":8557.1,
+        "high":8679.35,
+        "low":8459.5,
+        "close":8472.3,
         "volume":0.0,
         "timeframe":"M"
     }

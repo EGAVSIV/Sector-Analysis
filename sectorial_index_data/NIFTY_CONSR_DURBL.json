@@ -1,28 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T03:45:00.000",
-        "symbol":"NSE:NIFTY_CONSR_DURBL",
-        "open":26331.4,
-        "high":26352.4,
-        "low":25982.3,
-        "close":26020.2,
-        "volume":6881253.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
-        "datetime":"2022-11-18T03:45:00.000",
-        "symbol":"NSE:NIFTY_CONSR_DURBL",
-        "open":26056.2,
-        "high":26069.0,
-        "low":25712.4,
-        "close":25921.8,
-        "volume":7470102.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-21T03:45:00.000",
         "symbol":"NSE:NIFTY_CONSR_DURBL",
         "open":25837.7,
@@ -11000,6 +10978,28 @@
         "timeframe":"D"
     },
     {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_CONSR_DURBL",
+        "open":38255.35,
+        "high":38822.35,
+        "low":38219.65,
+        "close":38604.5,
+        "volume":31227602.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:NIFTY_CONSR_DURBL",
+        "open":38577.7,
+        "high":38600.3,
+        "low":38109.15,
+        "close":38209.1,
+        "volume":13367311.0,
+        "timeframe":"D"
+    },
+    {
         "Timeframe":"W",
         "datetime":"2021-08-09T03:45:00.000",
         "symbol":"NSE:NIFTY_CONSR_DURBL",
@@ -14051,10 +14051,10 @@
         "datetime":"2026-11-30T03:45:00.000",
         "symbol":"NSE:NIFTY_CONSR_DURBL",
         "open":38496.1,
-        "high":38529.85,
-        "low":38180.2,
-        "close":38185.9,
-        "volume":20946466.0,
+        "high":38822.35,
+        "low":38109.15,
+        "close":38209.95,
+        "volume":65541383.0,
         "timeframe":"W"
     },
     {
@@ -14759,6 +14759,17 @@
         "low":34579.2,
         "close":38185.9,
         "volume":592692967.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:NIFTY_CONSR_DURBL",
+        "open":38255.35,
+        "high":38822.35,
+        "low":38109.15,
+        "close":38209.95,
+        "volume":44594917.0,
         "timeframe":"M"
     }
 ]

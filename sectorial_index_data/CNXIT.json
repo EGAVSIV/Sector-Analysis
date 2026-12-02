@@ -1,28 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T03:45:00.000",
-        "symbol":"NSE:CNXIT",
-        "open":29810.44921875,
-        "high":29838.59960938,
-        "low":29610.09960938,
-        "close":29681.40039063,
-        "volume":13954152.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
-        "datetime":"2022-11-18T03:45:00.000",
-        "symbol":"NSE:CNXIT",
-        "open":29739.19921875,
-        "high":29890.5,
-        "low":29398.94921875,
-        "close":29669.25,
-        "volume":14957706.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-21T03:45:00.000",
         "symbol":"NSE:CNXIT",
         "open":29520.15039063,
@@ -10997,6 +10975,28 @@
         "low":32548.55,
         "close":33443.7,
         "volume":97886456.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:CNXIT",
+        "open":33197.4,
+        "high":33373.8,
+        "low":32765.0,
+        "close":33293.75,
+        "volume":33579670.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:CNXIT",
+        "open":32956.45,
+        "high":33034.55,
+        "low":32338.4,
+        "close":32376.1,
+        "volume":14861767.0,
         "timeframe":"D"
     },
     {
@@ -21994,9 +21994,9 @@
         "symbol":"NSE:CNXIT",
         "open":32948.45,
         "high":33443.75,
-        "low":32548.55,
-        "close":33443.7,
-        "volume":97886456.0,
+        "low":32338.4,
+        "close":32376.55,
+        "volume":146327916.0,
         "timeframe":"W"
     },
     {
@@ -26078,6 +26078,17 @@
         "low":30500.75,
         "close":33443.7,
         "volume":752342889.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:CNXIT",
+        "open":33197.4,
+        "high":33373.8,
+        "low":32338.4,
+        "close":32376.55,
+        "volume":48441460.0,
         "timeframe":"M"
     }
 ]

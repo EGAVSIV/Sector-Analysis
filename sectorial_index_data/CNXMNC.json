@@ -1,28 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-17T03:45:00.000",
-        "symbol":"NSE:CNXMNC",
-        "open":20060.65,
-        "high":20073.801,
-        "low":19948.301,
-        "close":19980.301,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
-        "datetime":"2022-11-18T03:45:00.000",
-        "symbol":"NSE:CNXMNC",
-        "open":20038.449,
-        "high":20056.35,
-        "low":19806.801,
-        "close":19912.65,
-        "volume":0.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-21T03:45:00.000",
         "symbol":"NSE:CNXMNC",
         "open":19916.301,
@@ -10996,6 +10974,28 @@
         "high":31400.3,
         "low":31053.85,
         "close":31359.1,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:CNXMNC",
+        "open":31325.5,
+        "high":31492.3,
+        "low":31281.75,
+        "close":31395.6,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-02T03:45:00.000",
+        "symbol":"NSE:CNXMNC",
+        "open":31352.3,
+        "high":31367.9,
+        "low":30932.85,
+        "close":31054.2,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -21993,9 +21993,9 @@
         "datetime":"2026-11-30T03:45:00.000",
         "symbol":"NSE:CNXMNC",
         "open":31080.45,
-        "high":31400.3,
-        "low":31053.85,
-        "close":31359.1,
+        "high":31492.3,
+        "low":30932.85,
+        "close":31053.65,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -26209,6 +26209,17 @@
         "high":31400.3,
         "low":28484.55,
         "close":31359.1,
+        "volume":0.0,
+        "timeframe":"M"
+    },
+    {
+        "Timeframe":"M",
+        "datetime":"2026-12-01T03:45:00.000",
+        "symbol":"NSE:CNXMNC",
+        "open":31325.5,
+        "high":31492.3,
+        "low":30932.85,
+        "close":31053.6,
         "volume":0.0,
         "timeframe":"M"
     }
