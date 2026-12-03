@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-21T03:45:00.000",
-        "symbol":"NSE:CNXFINANCE",
-        "open":18993.90039063,
-        "high":19024.40039063,
-        "low":18902.59960938,
-        "close":18949.59960938,
-        "volume":58044800.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-22T03:45:00.000",
         "symbol":"NSE:CNXFINANCE",
         "open":18987.69921875,
@@ -10995,8 +10984,19 @@
         "open":28722.7,
         "high":28741.1,
         "low":28444.9,
-        "close":28579.65,
-        "volume":68377401.0,
+        "close":28635.3,
+        "volume":115111296.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:CNXFINANCE",
+        "open":28750.15,
+        "high":28825.8,
+        "low":28445.65,
+        "close":28613.0,
+        "volume":108704464.0,
         "timeframe":"D"
     },
     {
@@ -19751,8 +19751,8 @@
         "open":28592.45,
         "high":29041.55,
         "low":28444.9,
-        "close":28579.65,
-        "volume":408471972.0,
+        "close":28613.0,
+        "volume":563910331.0,
         "timeframe":"W"
     },
     {
@@ -21775,8 +21775,8 @@
         "open":28896.3,
         "high":29031.6,
         "low":28444.9,
-        "close":28579.2,
-        "volume":213420720.0,
+        "close":28613.0,
+        "volume":368858636.0,
         "timeframe":"M"
     }
 ]

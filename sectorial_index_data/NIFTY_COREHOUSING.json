@@ -5351,8 +5351,19 @@
         "symbol":"NSE:NIFTY_COREHOUSING",
         "open":15626.25,
         "high":15632.9,
-        "low":15461.75,
-        "close":15524.6,
+        "low":15458.9,
+        "close":15516.65,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:NIFTY_COREHOUSING",
+        "open":15564.7,
+        "high":15578.75,
+        "low":15298.55,
+        "close":15406.75,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -6484,8 +6495,8 @@
         "symbol":"NSE:NIFTY_COREHOUSING",
         "open":15619.75,
         "high":15872.3,
-        "low":15461.75,
-        "close":15524.35,
+        "low":15298.55,
+        "close":15406.75,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -6759,8 +6770,8 @@
         "symbol":"NSE:NIFTY_COREHOUSING",
         "open":15872.3,
         "high":15872.3,
-        "low":15461.75,
-        "close":15524.3,
+        "low":15298.55,
+        "close":15406.75,
         "volume":0.0,
         "timeframe":"M"
     }

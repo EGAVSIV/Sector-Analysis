@@ -5352,7 +5352,18 @@
         "open":23595.2,
         "high":23627.25,
         "low":23474.65,
-        "close":23564.45,
+        "close":23596.65,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:NIFTY_MOBILITY",
+        "open":23658.85,
+        "high":23727.15,
+        "low":23415.15,
+        "close":23558.65,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -6484,8 +6495,8 @@
         "symbol":"NSE:NIFTY_MOBILITY",
         "open":23775.25,
         "high":24019.85,
-        "low":23474.65,
-        "close":23564.3,
+        "low":23415.15,
+        "close":23558.65,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -6759,8 +6770,8 @@
         "symbol":"NSE:NIFTY_MOBILITY",
         "open":23965.05,
         "high":24019.85,
-        "low":23474.65,
-        "close":23564.3,
+        "low":23415.15,
+        "close":23558.65,
         "volume":0.0,
         "timeframe":"M"
     }

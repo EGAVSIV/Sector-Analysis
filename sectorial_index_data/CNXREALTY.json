@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-21T03:45:00.000",
-        "symbol":"NSE:CNXREALTY",
-        "open":448.54998779,
-        "high":448.6499939,
-        "low":440.5,
-        "close":443.1000061,
-        "volume":23705624.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-22T03:45:00.000",
         "symbol":"NSE:CNXREALTY",
         "open":441.95001221,
@@ -10994,9 +10983,20 @@
         "symbol":"NSE:CNXREALTY",
         "open":966.05,
         "high":978.9,
-        "low":955.95,
-        "close":962.15,
-        "volume":4850173.0,
+        "low":955.15,
+        "close":958.7,
+        "volume":8524057.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:CNXREALTY",
+        "open":963.35,
+        "high":966.35,
+        "low":946.8,
+        "close":953.85,
+        "volume":7697592.0,
         "timeframe":"D"
     },
     {
@@ -21994,9 +21994,9 @@
         "symbol":"NSE:CNXREALTY",
         "open":963.35,
         "high":1003.55,
-        "low":955.95,
-        "close":962.15,
-        "volume":30808786.0,
+        "low":946.8,
+        "close":953.85,
+        "volume":42180262.0,
         "timeframe":"W"
     },
     {
@@ -24645,9 +24645,9 @@
         "symbol":"NSE:CNXREALTY",
         "open":1003.55,
         "high":1003.55,
-        "low":955.95,
-        "close":962.15,
-        "volume":15375407.0,
+        "low":946.8,
+        "close":953.85,
+        "volume":26746883.0,
         "timeframe":"M"
     }
 ]

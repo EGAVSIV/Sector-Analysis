@@ -5605,7 +5605,18 @@
         "open":9566.15,
         "high":9578.5,
         "low":9462.25,
-        "close":9492.15,
+        "close":9517.85,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:NIFTY_TOP_10_EW",
+        "open":9559.75,
+        "high":9572.5,
+        "low":9430.8,
+        "close":9478.15,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -6792,8 +6803,8 @@
         "symbol":"NSE:NIFTY_TOP_10_EW",
         "open":9516.35,
         "high":9686.8,
-        "low":9462.25,
-        "close":9492.5,
+        "low":9430.8,
+        "close":9478.15,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -7078,8 +7089,8 @@
         "symbol":"NSE:NIFTY_TOP_10_EW",
         "open":9625.0,
         "high":9649.45,
-        "low":9462.25,
-        "close":9492.5,
+        "low":9430.8,
+        "close":9478.15,
         "volume":0.0,
         "timeframe":"M"
     }

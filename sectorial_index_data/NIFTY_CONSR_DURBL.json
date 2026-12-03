@@ -1,17 +1,6 @@
 [
     {
         "Timeframe":"D",
-        "datetime":"2022-11-21T03:45:00.000",
-        "symbol":"NSE:NIFTY_CONSR_DURBL",
-        "open":25837.7,
-        "high":26002.95,
-        "low":25802.2,
-        "close":25973.95,
-        "volume":5497960.0,
-        "timeframe":"D"
-    },
-    {
-        "Timeframe":"D",
         "datetime":"2022-11-22T03:45:00.000",
         "symbol":"NSE:NIFTY_CONSR_DURBL",
         "open":26016.8,
@@ -10994,9 +10983,20 @@
         "symbol":"NSE:NIFTY_CONSR_DURBL",
         "open":38577.7,
         "high":38600.3,
-        "low":38109.15,
-        "close":38209.1,
-        "volume":13367311.0,
+        "low":38083.85,
+        "close":38203.95,
+        "volume":23398562.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:NIFTY_CONSR_DURBL",
+        "open":38319.7,
+        "high":38667.75,
+        "low":37820.5,
+        "close":38180.55,
+        "volume":49605141.0,
         "timeframe":"D"
     },
     {
@@ -14052,9 +14052,9 @@
         "symbol":"NSE:NIFTY_CONSR_DURBL",
         "open":38496.1,
         "high":38822.35,
-        "low":38109.15,
-        "close":38209.95,
-        "volume":65541383.0,
+        "low":37820.5,
+        "close":38180.55,
+        "volume":125177771.0,
         "timeframe":"W"
     },
     {
@@ -14767,9 +14767,9 @@
         "symbol":"NSE:NIFTY_CONSR_DURBL",
         "open":38255.35,
         "high":38822.35,
-        "low":38109.15,
-        "close":38209.95,
-        "volume":44594917.0,
+        "low":37820.5,
+        "close":38180.55,
+        "volume":104231305.0,
         "timeframe":"M"
     }
 ]

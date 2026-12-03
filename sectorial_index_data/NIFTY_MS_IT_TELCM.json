@@ -5352,7 +5352,18 @@
         "open":10145.3,
         "high":10149.3,
         "low":10012.15,
-        "close":10020.95,
+        "close":10058.85,
+        "volume":0.0,
+        "timeframe":"D"
+    },
+    {
+        "Timeframe":"D",
+        "datetime":"2026-12-03T03:45:00.000",
+        "symbol":"NSE:NIFTY_MS_IT_TELCM",
+        "open":10105.65,
+        "high":10175.95,
+        "low":10023.6,
+        "close":10058.4,
         "volume":0.0,
         "timeframe":"D"
     },
@@ -6485,7 +6496,7 @@
         "open":10142.55,
         "high":10220.95,
         "low":10012.15,
-        "close":10020.95,
+        "close":10058.4,
         "volume":0.0,
         "timeframe":"W"
     },
@@ -6760,7 +6771,7 @@
         "open":10183.95,
         "high":10205.4,
         "low":10012.15,
-        "close":10021.25,
+        "close":10058.4,
         "volume":0.0,
         "timeframe":"M"
     }
